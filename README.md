@@ -1,2 +1,3 @@
-# super-video-platform-s198
-Automated issue comment bot repository
+# Super Video Platform S198
+
+Automated issue comment bot repository.
